@@ -67,7 +67,6 @@
 
 | Pacman/AUR Dependencies                            | Description                      |
 | :------------------------------------------------- | :------------------------------- |
-| ghostscript                                        | required by mpv-pdf              |
 | [xdo](https://github.com/baskerville/xdo)          | extra commands to manage windows |
 | [xdotool](https://github.com/jordansissel/xdotool) | required for alt-tab using rofi  |
 | [rofi](https://github.com/davatorium/rofi)         | menu launcher for GUIs and CLIs  |
@@ -77,21 +76,13 @@
 
 ## archrice's neovim's configs automatically installs the following extensions when you open nvim
 
-| Neovim Dependencies                                                                           | description                                      |
-| :-------------------------------------------------------------------------------------------- | :----------------------------------------------- |
-| [supermaven-nvim](https://github.com/supermaven-inc/supermaven-nvim)                          | AI suggestions (`:SupermavenStop` to disable it) |
-| [flash.nvim](https://github.com/folke/flash.nvim)                                             | search with labels                               |
-| [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)                                   | edit/preview git changes                         |
-| [mason.nvim](https://github.com/williamboman/mason.nvim)                                      | LSP/linter/formatter binary installer            |
-| [mini.nvim](https://github.com/echasnovski/mini.nvim)                                         | library of 40+ independent Lua modules           |
-| [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)                                    | default configurations for LSP                   |
-| [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)                         | required by nvim-treesitter-textobjects          |
-| [nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects) | Syntax aware text-objects                        |
-| [lazy.nvim](https://github.com/folke/lazy.nvim)                                               | plugin manager                                   |
-| [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)                               | file explorer                                    |
-| [nui.nvim](https://github.com/MunifTanjim/nui.nvim)                                           | UI Component Library                             |
-| [plenary.nvim](https://github.com/nvim-lua/plenary.nvim)                                      | lua functions required by telescope              |
-| [snacks.nvim](https://github.com/folke/snacks.nvim)                                           | extendable fuzzy finder over lists               |
+| Neovim dependency                                                    | Description                                      | only inside |
+| -------------------------------------------------------------------- | ------------------------------------------------ | ----------- |
+| [supermaven-nvim](https://github.com/supermaven-inc/supermaven-nvim) | AI suggestions (`:SupermavenStop` to disable it) | neovim      |
+| [flash.nvim](https://github.com/folke/flash.nvim)                    | search with labels                               |             |
+| [mason.nvim](https://github.com/williamboman/mason.nvim)             | LSP/linter/formatter binary installer            | neovim      |
+| [mini.nvim](https://github.com/echasnovski/mini.nvim)                | library of 40+ independent Lua modules           |             |
+| [snacks.nvim](https://github.com/folke/snacks.nvim)                  | fzf + ripgrep + indent markers + file explorer   | neovim      |
 
 ## Modules used which are part of mini.nvim extension
 
@@ -106,8 +97,8 @@
 | mini.completion  | Completion and signature help            | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-completion.md)  | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-completion.txt)  |
 | mini.cursorword  | Autohighlight word under cursor          | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-cursorword.md)  | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-cursorword.txt)  |
 | mini.deps        | Plugin manager                           | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-deps.md)        | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-deps.txt)        |
+| mini.diff        | Work with diff hunks                     | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-diff.md)        | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-diff.txt)        |
 | mini.extra       | Extra 'mini.nvim' functionality          | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-extra.md)       | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-extra.txt)       |
-| mini.files       | Navigate and manipulate file system      | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-files.md)       | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-files.txt)       |
 | mini.hipatterns  | Highlight patterns in text               | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-hipatterns.md)  | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-hipatterns.txt)  |
 | mini.icons       | Icon provider                            | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-icons.md)       | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-icons.txt)       |
 | mini.indentscope | Visualize and work with indent scope     | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-indentscope.md) | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-indentscope.txt) |
@@ -115,9 +106,10 @@
 | mini.notify      | Show notifications                       | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-notify.md)      | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-notify.txt)      |
 | mini.operators   | Text edit operators                      | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-operators.md)   | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-operators.txt)   |
 | mini.pairs       | Autopairs                                | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-pairs.md)       | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-pairs.txt)       |
-| mini.pick        | Pick anything                            | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-pick.md)        | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-pick.txt)        |
+| mini.snippets    | Manage and expand snippets               | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-snippets.md)    | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-snippets.txt)    |
 | mini.splitjoin   | Split and join arguments                 | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-splitjoin.md)   | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-splitjoin.txt)   |
-| mini.statusline  | Statusline                               | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-statusline.md)  | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-statusline.txt)  |
 | mini.starter     | Start screen                             | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-starter.md)     | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-starter.txt)     |
+| mini.statusline  | Statusline                               | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-statusline.md)  | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-statusline.txt)  |
 | mini.surround    | Surround actions                         | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-surround.md)    | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-surround.txt)    |
 | mini.tabline     | Tabline                                  | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-tabline.md)     | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-tabline.txt)     |
+| mini.trailspace  | Trailspace (highlight and remove)        | [README](https://github.com/echasnovski/mini.nvim/blob/main/readmes/mini-trailspace.md)  | [Help file](https://github.com/echasnovski/mini.nvim/blob/main/doc/mini-trailspace.txt)  |
